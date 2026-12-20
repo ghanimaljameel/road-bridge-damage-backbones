@@ -1,0 +1,29 @@
+Rows: 120 (expected 120)
+
+Duplicate model-seed-fold keys: 0
+
+Missing model-seed-fold cells: 0
+
+Models in file: True
+
+All metrics within [-1, 1]: True; any NaN: False
+
+Accuracy x 164 is an integer for all runs: True
+
+Runs with accuracy < 0.93:
+                     model  seed  fold  epochs  accuracy
+EfficientNet-B1 (baseline)     0     2       5  0.920732
+             MobileNetV4-M     1     3       2  0.914634
+          EfficientNetV2-S     2     1       2  0.926829
+             MobileNetV4-M     2     1       3  0.920732
+             MobileNetV4-M     2     2       8  0.902439
+
+Runs whose best epoch was 1 or 2:
+           model  seed  fold  epochs  accuracy
+ DINOv2 ViT-S/14     0     1       1  0.987805
+ DINOv2 ViT-S/14     0     3       1  0.963415
+ DINOv2 ViT-S/14     1     1       2  0.975610
+EfficientNetV2-S     1     2       2  0.945122
+   MobileNetV4-M     1     3       2  0.914634
+EfficientNetV2-S     2     1       2  0.926829
+ DINOv2 ViT-S/14     2     4       1  0.993902

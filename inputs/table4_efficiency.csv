@@ -1,0 +1,9 @@
+model,params_M,GMACs,cpu_ms
+EfficientNet-B1 (baseline),6.52,0.57,56.9
+MobileNetV3-L (baseline),4.2,0.22,25.37
+ResNet-152 (baseline),58.15,11.51,423.2
+ConvNeXt V2-T,27.87,4.45,181.31
+EfficientNetV2-S,20.18,2.85,233.68
+Swin-T,27.52,4.49,216.85
+DINOv2 ViT-S/14,21.63,5.51,152.96
+MobileNetV4-M,8.44,0.83,49.4

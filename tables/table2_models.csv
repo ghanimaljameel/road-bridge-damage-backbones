@@ -1,0 +1,9 @@
+Model,Family,Pretraining,Peak LR,Params (M),GMACs,CPU latency (ms)
+EfficientNet-B1*,CNN,ImageNet-1k,3 × 10⁻⁴,6.52,0.57,56.9
+MobileNetV3-L*,CNN (mobile),ImageNet-1k,3 × 10⁻⁴,4.20,0.22,25.4
+ResNet-152*,CNN,ImageNet-1k,3 × 10⁻⁴,58.15,11.51,423.2
+ConvNeXt V2-T,CNN,"FCMAE, ImageNet-22k → 1k",1 × 10⁻⁴,27.87,4.45,181.3
+EfficientNetV2-S,CNN,ImageNet-21k → 1k,2 × 10⁻⁴,20.18,2.85,233.7
+Swin-T,Transformer,ImageNet-22k → 1k,1 × 10⁻⁴,27.52,4.49,216.8
+DINOv2 ViT-S/14,Transformer (self-supervised),LVD-142M (self-supervised),5 × 10⁻⁵,21.63,5.51,153.0
+MobileNetV4-M,CNN (mobile),ImageNet-1k,3 × 10⁻⁴,8.44,0.83,49.4

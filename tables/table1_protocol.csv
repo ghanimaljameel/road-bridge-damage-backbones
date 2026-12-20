@@ -1,0 +1,12 @@
+Aspect,Li et al. (2026),This study
+Input images,"820 orthophotos of the 2011 Great East Japan Earthquake, converted by the authors into segmentation maps (roads and bridges, water, other) before classification","The same 820 orthophotos in their original colour form, as released in the archive"
+Data split,"One fixed split: 600 training (300/300), 220 test (110/110)","Stratified 5-fold CV × 3 seeds = 15 runs per model, 164 test images per run"
+Validation set,None (released code),15% of each training fold (stratified)
+Model,"Backbone + feature pyramid network + convolutional/fully connected head","Backbone + its standard timm classification head (no feature pyramid network)"
+Backbones,"EfficientNet-B1, MobileNetV3-L, ResNet-152","The same three plus ConvNeXt V2-T, EfficientNetV2-S, Swin-T, DINOv2 ViT-S/14, MobileNetV4-M"
+Pretraining,"ImageNet weights for EfficientNet-B1 and ResNet-152; MobileNetV3-L randomly initialised (released code)",Pretrained timm weights for all eight backbones (Table 2)
+Training,"Adam, learning rate 0.001 divided by 10 at epoch 60; 100 epochs; batch 8; binary cross-entropy; weights after the last epoch kept (released code)","AdamW, one-cycle schedule; up to 40 epochs with early stopping (patience 8) on validation loss; batch 16; best weights restored"
+Input processing,"Padded from 600 × 480 to 640 × 640; no normalisation or augmentation (released code)","Resized to 224 × 224; ImageNet normalisation; 90° rotations and flips"
+Uncertainty and tests,None reported,"Mean ± SD over 15 runs; bootstrap 95% CIs; Friedman, Nemenyi, corrected resampled t-test with Holm, McNemar"
+Error analysis,Manual review of misclassified test images,"Grad-CAM on correct and misclassified images"
+Computational cost,Not reported,"Parameters, GMACs, CPU latency"

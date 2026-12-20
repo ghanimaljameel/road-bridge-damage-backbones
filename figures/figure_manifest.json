@@ -1,0 +1,60 @@
+{
+  "Figure2_run_level_results": {
+    "figure": 2,
+    "n": "15 runs per model (5 folds x 3 seeds); 164 test images per run",
+    "shows": "box = IQR, whiskers = 1.5 IQR, line = mean; points = individual runs",
+    "ledger": [
+      "accuracy_mean_*",
+      "mcc_mean_*",
+      "li2026_accuracy_*"
+    ]
+  },
+  "Figure3_critical_difference": {
+    "figure": 3,
+    "n": "15 blocks (seed x fold), 8 models",
+    "test": "Friedman + Nemenyi, alpha 0.05",
+    "ledger": [
+      "mean_rank_*",
+      "nemenyi_cd",
+      "friedman_chi2",
+      "friedman_p"
+    ],
+    "cliques": [
+      [
+        "ConvNeXt V2-T",
+        "DINOv2 ViT-S/14"
+      ],
+      [
+        "Swin-T",
+        "EfficientNetV2-S"
+      ],
+      [
+        "DINOv2 ViT-S/14",
+        "EfficientNet-B1 (baseline)"
+      ]
+    ]
+  },
+  "Figure6_accuracy_vs_cost": {
+    "figure": 6,
+    "n": "15 runs per model; efficiency: 1 measurement per model (20 timed passes)",
+    "error bars": "SD over 15 runs",
+    "ledger": [
+      "accuracy_mean_*",
+      "accuracy_sd_*",
+      "gmacs_*",
+      "cpu_ms_*",
+      "params_m_*"
+    ]
+  },
+  "Figure4_corrected_t_test": {
+    "figure": 4,
+    "n": "15 paired runs per comparison",
+    "test": "corrected resampled t-test (Bouckaert & Frank 2004), df 14, Holm over 7",
+    "ledger": [
+      "ct_diff_f1_*",
+      "ct_ci_lo_*",
+      "ct_ci_hi_*",
+      "ct_pholm_*"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1
+EfficientNet-B1 (baseline),94.09,98.99,89.09,93.78
+MobileNetV3-L (baseline),84.55,90.43,77.27,83.33
+ResNet-152 (baseline),83.18,82.89,83.64,83.26

@@ -1,0 +1,3178 @@
+{
+ "n_runs_total": {
+  "value": 120,
+  "unit": "runs",
+  "n": null,
+  "description": "training runs (8 models x 3 seeds x 5 folds)",
+  "source": "fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "n_images": {
+  "value": 820,
+  "unit": "images",
+  "n": null,
+  "description": "images after MD5 de-duplication (410 damaged, 410 undamaged)",
+  "source": "notebook cell 3 output",
+  "date": "2026-12-20"
+ },
+ "n_images_damaged": {
+  "value": 410,
+  "unit": "images",
+  "n": null,
+  "description": "damaged images",
+  "source": "notebook cell 3 output",
+  "date": "2026-12-20"
+ },
+ "n_images_undamaged": {
+  "value": 410,
+  "unit": "images",
+  "n": null,
+  "description": "undamaged images ('good' folder)",
+  "source": "notebook cell 3 output",
+  "date": "2026-12-20"
+ },
+ "n_duplicate_files": {
+  "value": 0,
+  "unit": "files",
+  "n": null,
+  "description": "duplicate image files by MD5",
+  "source": "notebook cell 3 output",
+  "date": "2026-12-20"
+ },
+ "n_test_per_fold": {
+  "value": 164,
+  "unit": "images",
+  "n": null,
+  "description": "test images per fold",
+  "source": "derived: 820/5",
+  "date": "2026-12-20"
+ },
+ "n_runs_acc_below_93": {
+  "value": 5,
+  "unit": "runs",
+  "n": 120,
+  "description": "runs with accuracy below 93%",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "n_runs_best_epoch_le2": {
+  "value": 7,
+  "unit": "runs",
+  "n": 120,
+  "description": "runs whose best validation epoch was 1 or 2",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_median_efficientnetb1": {
+  "value": 10.0,
+  "unit": "epochs",
+  "n": 15,
+  "description": "median best epoch, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_min_efficientnetb1": {
+  "value": 4,
+  "unit": "epochs",
+  "n": 15,
+  "description": "min best epoch, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_max_efficientnetb1": {
+  "value": 29,
+  "unit": "epochs",
+  "n": 15,
+  "description": "max best epoch, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "n_perfect_runs_efficientnetb1": {
+  "value": 0,
+  "unit": "runs",
+  "n": 15,
+  "description": "runs with 100% test accuracy, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "train_s_median_efficientnetb1": {
+  "value": 126.1,
+  "unit": "s",
+  "n": 15,
+  "description": "median training time per run (T4 GPU), EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_median_mobilenetv3l": {
+  "value": 10.0,
+  "unit": "epochs",
+  "n": 15,
+  "description": "median best epoch, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_min_mobilenetv3l": {
+  "value": 4,
+  "unit": "epochs",
+  "n": 15,
+  "description": "min best epoch, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_max_mobilenetv3l": {
+  "value": 18,
+  "unit": "epochs",
+  "n": 15,
+  "description": "max best epoch, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "n_perfect_runs_mobilenetv3l": {
+  "value": 0,
+  "unit": "runs",
+  "n": 15,
+  "description": "runs with 100% test accuracy, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "train_s_median_mobilenetv3l": {
+  "value": 105.4,
+  "unit": "s",
+  "n": 15,
+  "description": "median training time per run (T4 GPU), MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_median_resnet152": {
+  "value": 9.0,
+  "unit": "epochs",
+  "n": 15,
+  "description": "median best epoch, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_min_resnet152": {
+  "value": 3,
+  "unit": "epochs",
+  "n": 15,
+  "description": "min best epoch, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_max_resnet152": {
+  "value": 26,
+  "unit": "epochs",
+  "n": 15,
+  "description": "max best epoch, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "n_perfect_runs_resnet152": {
+  "value": 3,
+  "unit": "runs",
+  "n": 15,
+  "description": "runs with 100% test accuracy, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "train_s_median_resnet152": {
+  "value": 156.7,
+  "unit": "s",
+  "n": 15,
+  "description": "median training time per run (T4 GPU), ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_median_convnextv2t": {
+  "value": 7.0,
+  "unit": "epochs",
+  "n": 15,
+  "description": "median best epoch, ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_min_convnextv2t": {
+  "value": 4,
+  "unit": "epochs",
+  "n": 15,
+  "description": "min best epoch, ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_max_convnextv2t": {
+  "value": 32,
+  "unit": "epochs",
+  "n": 15,
+  "description": "max best epoch, ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "n_perfect_runs_convnextv2t": {
+  "value": 2,
+  "unit": "runs",
+  "n": 15,
+  "description": "runs with 100% test accuracy, ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "train_s_median_convnextv2t": {
+  "value": 127.1,
+  "unit": "s",
+  "n": 15,
+  "description": "median training time per run (T4 GPU), ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_median_efficientnetv2s": {
+  "value": 9.0,
+  "unit": "epochs",
+  "n": 15,
+  "description": "median best epoch, EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_min_efficientnetv2s": {
+  "value": 2,
+  "unit": "epochs",
+  "n": 15,
+  "description": "min best epoch, EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_max_efficientnetv2s": {
+  "value": 40,
+  "unit": "epochs",
+  "n": 15,
+  "description": "max best epoch, EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "n_perfect_runs_efficientnetv2s": {
+  "value": 0,
+  "unit": "runs",
+  "n": 15,
+  "description": "runs with 100% test accuracy, EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "train_s_median_efficientnetv2s": {
+  "value": 143.2,
+  "unit": "s",
+  "n": 15,
+  "description": "median training time per run (T4 GPU), EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_median_swint": {
+  "value": 10.0,
+  "unit": "epochs",
+  "n": 15,
+  "description": "median best epoch, Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_min_swint": {
+  "value": 3,
+  "unit": "epochs",
+  "n": 15,
+  "description": "min best epoch, Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_max_swint": {
+  "value": 26,
+  "unit": "epochs",
+  "n": 15,
+  "description": "max best epoch, Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "n_perfect_runs_swint": {
+  "value": 1,
+  "unit": "runs",
+  "n": 15,
+  "description": "runs with 100% test accuracy, Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "train_s_median_swint": {
+  "value": 124.8,
+  "unit": "s",
+  "n": 15,
+  "description": "median training time per run (T4 GPU), Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_median_dinov2vits14": {
+  "value": 6.0,
+  "unit": "epochs",
+  "n": 15,
+  "description": "median best epoch, DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_min_dinov2vits14": {
+  "value": 1,
+  "unit": "epochs",
+  "n": 15,
+  "description": "min best epoch, DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_max_dinov2vits14": {
+  "value": 15,
+  "unit": "epochs",
+  "n": 15,
+  "description": "max best epoch, DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "n_perfect_runs_dinov2vits14": {
+  "value": 0,
+  "unit": "runs",
+  "n": 15,
+  "description": "runs with 100% test accuracy, DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "train_s_median_dinov2vits14": {
+  "value": 86.1,
+  "unit": "s",
+  "n": 15,
+  "description": "median training time per run (T4 GPU), DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_median_mobilenetv4m": {
+  "value": 16.0,
+  "unit": "epochs",
+  "n": 15,
+  "description": "median best epoch, MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_min_mobilenetv4m": {
+  "value": 2,
+  "unit": "epochs",
+  "n": 15,
+  "description": "min best epoch, MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "epochs_max_mobilenetv4m": {
+  "value": 30,
+  "unit": "epochs",
+  "n": 15,
+  "description": "max best epoch, MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "n_perfect_runs_mobilenetv4m": {
+  "value": 0,
+  "unit": "runs",
+  "n": 15,
+  "description": "runs with 100% test accuracy, MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "train_s_median_mobilenetv4m": {
+  "value": 154.0,
+  "unit": "s",
+  "n": 15,
+  "description": "median training time per run (T4 GPU), MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_mean_efficientnetb1": {
+  "value": 96.3,
+  "unit": "%",
+  "n": 15,
+  "description": "mean accuracy over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "accuracy_sd_efficientnetb1": {
+  "value": 1.85,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of accuracy over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_mean_efficientnetb1": {
+  "value": 96.99,
+  "unit": "%",
+  "n": 15,
+  "description": "mean precision over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_sd_efficientnetb1": {
+  "value": 2.08,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of precision over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_mean_efficientnetb1": {
+  "value": 95.61,
+  "unit": "%",
+  "n": 15,
+  "description": "mean recall over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_sd_efficientnetb1": {
+  "value": 3.12,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of recall over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_mean_efficientnetb1": {
+  "value": 96.26,
+  "unit": "%",
+  "n": 15,
+  "description": "mean f1 over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_sd_efficientnetb1": {
+  "value": 1.89,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of f1 over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_mean_efficientnetb1": {
+  "value": 99.35,
+  "unit": "%",
+  "n": 15,
+  "description": "mean auc over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_sd_efficientnetb1": {
+  "value": 0.43,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of auc over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_mean_efficientnetb1": {
+  "value": 92.67,
+  "unit": "%",
+  "n": 15,
+  "description": "mean mcc over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_sd_efficientnetb1": {
+  "value": 3.69,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of mcc over 15 runs, EfficientNet-B1",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed0_efficientnetb1": {
+  "value": 95.49,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 0, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed1_efficientnetb1": {
+  "value": 96.34,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 1, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed2_efficientnetb1": {
+  "value": 97.07,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 2, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_min_efficientnetb1": {
+  "value": 92.07,
+  "unit": "%",
+  "n": 15,
+  "description": "lowest run accuracy, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_max_efficientnetb1": {
+  "value": 99.39,
+  "unit": "%",
+  "n": 15,
+  "description": "highest run accuracy, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_mean_mobilenetv3l": {
+  "value": 97.2,
+  "unit": "%",
+  "n": 15,
+  "description": "mean accuracy over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "accuracy_sd_mobilenetv3l": {
+  "value": 1.63,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of accuracy over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_mean_mobilenetv3l": {
+  "value": 98.43,
+  "unit": "%",
+  "n": 15,
+  "description": "mean precision over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_sd_mobilenetv3l": {
+  "value": 1.26,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of precision over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_mean_mobilenetv3l": {
+  "value": 95.93,
+  "unit": "%",
+  "n": 15,
+  "description": "mean recall over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_sd_mobilenetv3l": {
+  "value": 3.08,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of recall over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_mean_mobilenetv3l": {
+  "value": 97.14,
+  "unit": "%",
+  "n": 15,
+  "description": "mean f1 over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_sd_mobilenetv3l": {
+  "value": 1.69,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of f1 over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_mean_mobilenetv3l": {
+  "value": 99.64,
+  "unit": "%",
+  "n": 15,
+  "description": "mean auc over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_sd_mobilenetv3l": {
+  "value": 0.31,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of auc over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_mean_mobilenetv3l": {
+  "value": 94.47,
+  "unit": "%",
+  "n": 15,
+  "description": "mean mcc over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_sd_mobilenetv3l": {
+  "value": 3.17,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of mcc over 15 runs, MobileNetV3-L",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed0_mobilenetv3l": {
+  "value": 98.05,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 0, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed1_mobilenetv3l": {
+  "value": 96.59,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 1, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed2_mobilenetv3l": {
+  "value": 96.95,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 2, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_min_mobilenetv3l": {
+  "value": 93.9,
+  "unit": "%",
+  "n": 15,
+  "description": "lowest run accuracy, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_max_mobilenetv3l": {
+  "value": 99.39,
+  "unit": "%",
+  "n": 15,
+  "description": "highest run accuracy, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_mean_resnet152": {
+  "value": 98.46,
+  "unit": "%",
+  "n": 15,
+  "description": "mean accuracy over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "accuracy_sd_resnet152": {
+  "value": 1.17,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of accuracy over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_mean_resnet152": {
+  "value": 98.79,
+  "unit": "%",
+  "n": 15,
+  "description": "mean precision over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_sd_resnet152": {
+  "value": 1.34,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of precision over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_mean_resnet152": {
+  "value": 98.13,
+  "unit": "%",
+  "n": 15,
+  "description": "mean recall over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_sd_resnet152": {
+  "value": 2.0,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of recall over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_mean_resnet152": {
+  "value": 98.44,
+  "unit": "%",
+  "n": 15,
+  "description": "mean f1 over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_sd_resnet152": {
+  "value": 1.19,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of f1 over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_mean_resnet152": {
+  "value": 99.87,
+  "unit": "%",
+  "n": 15,
+  "description": "mean auc over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_sd_resnet152": {
+  "value": 0.13,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of auc over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_mean_resnet152": {
+  "value": 96.94,
+  "unit": "%",
+  "n": 15,
+  "description": "mean mcc over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_sd_resnet152": {
+  "value": 2.31,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of mcc over 15 runs, ResNet-152",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed0_resnet152": {
+  "value": 98.17,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 0, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed1_resnet152": {
+  "value": 98.29,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 1, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed2_resnet152": {
+  "value": 98.9,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 2, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_min_resnet152": {
+  "value": 96.34,
+  "unit": "%",
+  "n": 15,
+  "description": "lowest run accuracy, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_max_resnet152": {
+  "value": 100.0,
+  "unit": "%",
+  "n": 15,
+  "description": "highest run accuracy, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_mean_convnextv2t": {
+  "value": 98.82,
+  "unit": "%",
+  "n": 15,
+  "description": "mean accuracy over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "accuracy_sd_convnextv2t": {
+  "value": 0.75,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of accuracy over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_mean_convnextv2t": {
+  "value": 98.64,
+  "unit": "%",
+  "n": 15,
+  "description": "mean precision over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_sd_convnextv2t": {
+  "value": 1.25,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of precision over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_mean_convnextv2t": {
+  "value": 99.02,
+  "unit": "%",
+  "n": 15,
+  "description": "mean recall over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_sd_convnextv2t": {
+  "value": 1.15,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of recall over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_mean_convnextv2t": {
+  "value": 98.82,
+  "unit": "%",
+  "n": 15,
+  "description": "mean f1 over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_sd_convnextv2t": {
+  "value": 0.74,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of f1 over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_mean_convnextv2t": {
+  "value": 99.94,
+  "unit": "%",
+  "n": 15,
+  "description": "mean auc over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_sd_convnextv2t": {
+  "value": 0.09,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of auc over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_mean_convnextv2t": {
+  "value": 97.66,
+  "unit": "%",
+  "n": 15,
+  "description": "mean mcc over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_sd_convnextv2t": {
+  "value": 1.48,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of mcc over 15 runs, ConvNeXt V2-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed0_convnextv2t": {
+  "value": 98.54,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 0, ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed1_convnextv2t": {
+  "value": 99.15,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 1, ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed2_convnextv2t": {
+  "value": 98.78,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 2, ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_min_convnextv2t": {
+  "value": 97.56,
+  "unit": "%",
+  "n": 15,
+  "description": "lowest run accuracy, ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_max_convnextv2t": {
+  "value": 100.0,
+  "unit": "%",
+  "n": 15,
+  "description": "highest run accuracy, ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_mean_efficientnetv2s": {
+  "value": 96.5,
+  "unit": "%",
+  "n": 15,
+  "description": "mean accuracy over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "accuracy_sd_efficientnetv2s": {
+  "value": 2.0,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of accuracy over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_mean_efficientnetv2s": {
+  "value": 97.07,
+  "unit": "%",
+  "n": 15,
+  "description": "mean precision over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_sd_efficientnetv2s": {
+  "value": 2.31,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of precision over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_mean_efficientnetv2s": {
+  "value": 95.93,
+  "unit": "%",
+  "n": 15,
+  "description": "mean recall over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_sd_efficientnetv2s": {
+  "value": 2.51,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of recall over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_mean_efficientnetv2s": {
+  "value": 96.48,
+  "unit": "%",
+  "n": 15,
+  "description": "mean f1 over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_sd_efficientnetv2s": {
+  "value": 2.02,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of f1 over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_mean_efficientnetv2s": {
+  "value": 99.14,
+  "unit": "%",
+  "n": 15,
+  "description": "mean auc over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_sd_efficientnetv2s": {
+  "value": 1.01,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of auc over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_mean_efficientnetv2s": {
+  "value": 93.05,
+  "unit": "%",
+  "n": 15,
+  "description": "mean mcc over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_sd_efficientnetv2s": {
+  "value": 4.0,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of mcc over 15 runs, EfficientNetV2-S",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed0_efficientnetv2s": {
+  "value": 96.83,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 0, EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed1_efficientnetv2s": {
+  "value": 96.22,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 1, EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed2_efficientnetv2s": {
+  "value": 96.46,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 2, EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_min_efficientnetv2s": {
+  "value": 92.68,
+  "unit": "%",
+  "n": 15,
+  "description": "lowest run accuracy, EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_max_efficientnetv2s": {
+  "value": 99.39,
+  "unit": "%",
+  "n": 15,
+  "description": "highest run accuracy, EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_mean_swint": {
+  "value": 98.7,
+  "unit": "%",
+  "n": 15,
+  "description": "mean accuracy over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "accuracy_sd_swint": {
+  "value": 0.83,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of accuracy over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_mean_swint": {
+  "value": 98.97,
+  "unit": "%",
+  "n": 15,
+  "description": "mean precision over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_sd_swint": {
+  "value": 1.51,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of precision over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_mean_swint": {
+  "value": 98.46,
+  "unit": "%",
+  "n": 15,
+  "description": "mean recall over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_sd_swint": {
+  "value": 1.17,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of recall over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_mean_swint": {
+  "value": 98.7,
+  "unit": "%",
+  "n": 15,
+  "description": "mean f1 over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_sd_swint": {
+  "value": 0.82,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of f1 over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_mean_swint": {
+  "value": 99.94,
+  "unit": "%",
+  "n": 15,
+  "description": "mean auc over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_sd_swint": {
+  "value": 0.1,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of auc over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_mean_swint": {
+  "value": 97.42,
+  "unit": "%",
+  "n": 15,
+  "description": "mean mcc over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_sd_swint": {
+  "value": 1.63,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of mcc over 15 runs, Swin-T",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed0_swint": {
+  "value": 98.9,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 0, Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed1_swint": {
+  "value": 98.54,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 1, Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed2_swint": {
+  "value": 98.66,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 2, Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_min_swint": {
+  "value": 96.95,
+  "unit": "%",
+  "n": 15,
+  "description": "lowest run accuracy, Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_max_swint": {
+  "value": 100.0,
+  "unit": "%",
+  "n": 15,
+  "description": "highest run accuracy, Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_mean_dinov2vits14": {
+  "value": 97.56,
+  "unit": "%",
+  "n": 15,
+  "description": "mean accuracy over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "accuracy_sd_dinov2vits14": {
+  "value": 1.44,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of accuracy over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_mean_dinov2vits14": {
+  "value": 98.09,
+  "unit": "%",
+  "n": 15,
+  "description": "mean precision over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_sd_dinov2vits14": {
+  "value": 2.06,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of precision over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_mean_dinov2vits14": {
+  "value": 97.07,
+  "unit": "%",
+  "n": 15,
+  "description": "mean recall over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_sd_dinov2vits14": {
+  "value": 2.76,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of recall over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_mean_dinov2vits14": {
+  "value": 97.54,
+  "unit": "%",
+  "n": 15,
+  "description": "mean f1 over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_sd_dinov2vits14": {
+  "value": 1.46,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of f1 over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_mean_dinov2vits14": {
+  "value": 99.63,
+  "unit": "%",
+  "n": 15,
+  "description": "mean auc over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_sd_dinov2vits14": {
+  "value": 0.39,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of auc over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_mean_dinov2vits14": {
+  "value": 95.2,
+  "unit": "%",
+  "n": 15,
+  "description": "mean mcc over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_sd_dinov2vits14": {
+  "value": 2.8,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of mcc over 15 runs, DINOv2 ViT-S/14",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed0_dinov2vits14": {
+  "value": 98.05,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 0, DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed1_dinov2vits14": {
+  "value": 97.8,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 1, DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed2_dinov2vits14": {
+  "value": 96.83,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 2, DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_min_dinov2vits14": {
+  "value": 95.12,
+  "unit": "%",
+  "n": 15,
+  "description": "lowest run accuracy, DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_max_dinov2vits14": {
+  "value": 99.39,
+  "unit": "%",
+  "n": 15,
+  "description": "highest run accuracy, DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_mean_mobilenetv4m": {
+  "value": 96.38,
+  "unit": "%",
+  "n": 15,
+  "description": "mean accuracy over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "accuracy_sd_mobilenetv4m": {
+  "value": 2.82,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of accuracy over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_mean_mobilenetv4m": {
+  "value": 96.97,
+  "unit": "%",
+  "n": 15,
+  "description": "mean precision over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "precision_sd_mobilenetv4m": {
+  "value": 2.59,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of precision over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_mean_mobilenetv4m": {
+  "value": 95.77,
+  "unit": "%",
+  "n": 15,
+  "description": "mean recall over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "recall_sd_mobilenetv4m": {
+  "value": 3.85,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of recall over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_mean_mobilenetv4m": {
+  "value": 96.34,
+  "unit": "%",
+  "n": 15,
+  "description": "mean f1 over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "f1_sd_mobilenetv4m": {
+  "value": 2.88,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of f1 over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_mean_mobilenetv4m": {
+  "value": 99.03,
+  "unit": "%",
+  "n": 15,
+  "description": "mean auc over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "auc_sd_mobilenetv4m": {
+  "value": 1.16,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of auc over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_mean_mobilenetv4m": {
+  "value": 92.82,
+  "unit": "%",
+  "n": 15,
+  "description": "mean mcc over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "mcc_sd_mobilenetv4m": {
+  "value": 5.57,
+  "unit": "%",
+  "n": 15,
+  "description": "SD of mcc over 15 runs, MobileNetV4-M",
+  "source": "analyse.py <- fold_metrics.csv",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed0_mobilenetv4m": {
+  "value": 97.56,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 0, MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed1_mobilenetv4m": {
+  "value": 96.59,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 1, MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_mean_seed2_mobilenetv4m": {
+  "value": 95.0,
+  "unit": "%",
+  "n": 5,
+  "description": "mean accuracy over 5 folds, seed 2, MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_min_mobilenetv4m": {
+  "value": 90.24,
+  "unit": "%",
+  "n": 15,
+  "description": "lowest run accuracy, MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "accuracy_max_mobilenetv4m": {
+  "value": 99.39,
+  "unit": "%",
+  "n": 15,
+  "description": "highest run accuracy, MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_accuracy_efficientnetb1": {
+  "value": 94.09,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 accuracy, single 600/220 split, EfficientNet-B1",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_accuracy_efficientnetb1": {
+  "value": 2.21,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. accuracy, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_precision_efficientnetb1": {
+  "value": 98.99,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 precision, single 600/220 split, EfficientNet-B1",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_precision_efficientnetb1": {
+  "value": -2.0,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. precision, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_recall_efficientnetb1": {
+  "value": 89.09,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 recall, single 600/220 split, EfficientNet-B1",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_recall_efficientnetb1": {
+  "value": 6.52,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. recall, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_f1_efficientnetb1": {
+  "value": 93.78,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 f1, single 600/220 split, EfficientNet-B1",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_f1_efficientnetb1": {
+  "value": 2.48,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. f1, EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_accuracy_mobilenetv3l": {
+  "value": 84.55,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 accuracy, single 600/220 split, MobileNetV3-L",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_accuracy_mobilenetv3l": {
+  "value": 12.65,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. accuracy, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_precision_mobilenetv3l": {
+  "value": 90.43,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 precision, single 600/220 split, MobileNetV3-L",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_precision_mobilenetv3l": {
+  "value": 8.0,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. precision, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_recall_mobilenetv3l": {
+  "value": 77.27,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 recall, single 600/220 split, MobileNetV3-L",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_recall_mobilenetv3l": {
+  "value": 18.66,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. recall, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_f1_mobilenetv3l": {
+  "value": 83.33,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 f1, single 600/220 split, MobileNetV3-L",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_f1_mobilenetv3l": {
+  "value": 13.81,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. f1, MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_accuracy_resnet152": {
+  "value": 83.18,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 accuracy, single 600/220 split, ResNet-152",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_accuracy_resnet152": {
+  "value": 15.28,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. accuracy, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_precision_resnet152": {
+  "value": 82.89,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 precision, single 600/220 split, ResNet-152",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_precision_resnet152": {
+  "value": 15.9,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. precision, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_recall_resnet152": {
+  "value": 83.64,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 recall, single 600/220 split, ResNet-152",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_recall_resnet152": {
+  "value": 14.49,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. recall, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "li2026_f1_resnet152": {
+  "value": 83.26,
+  "unit": "%",
+  "n": 220,
+  "description": "Li et al. (2026) Table 4 f1, single 600/220 split, ResNet-152",
+  "source": "Li et al. 2026, Table 4 (via notebook LI_2026)",
+  "date": "2026-12-20"
+ },
+ "diff_vs_li_f1_resnet152": {
+  "value": 15.18,
+  "unit": "percentage points",
+  "n": null,
+  "description": "our mean minus Li et al. f1, ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "friedman_chi2": {
+  "value": 38.8,
+  "unit": "",
+  "n": 15,
+  "description": "Friedman chi-square on F1, 8 models, 15 blocks",
+  "source": "analyse.py (matches notebook)",
+  "date": "2026-12-20"
+ },
+ "friedman_df": {
+  "value": 7,
+  "unit": "",
+  "n": null,
+  "description": "Friedman df",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "friedman_p": {
+  "value": 2.14e-06,
+  "unit": "",
+  "n": 15,
+  "description": "Friedman p",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "iman_davenport_F": {
+  "value": 8.2,
+  "unit": "",
+  "n": 15,
+  "description": "Iman-Davenport F",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "iman_davenport_df1": {
+  "value": 7,
+  "unit": "",
+  "n": null,
+  "description": "",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "iman_davenport_df2": {
+  "value": 98,
+  "unit": "",
+  "n": null,
+  "description": "",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "iman_davenport_p": {
+  "value": 7.63e-08,
+  "unit": "",
+  "n": 15,
+  "description": "Iman-Davenport p",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "kendall_w": {
+  "value": 0.37,
+  "unit": "",
+  "n": 15,
+  "description": "Kendall's W across 15 runs",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "mean_rank_efficientnetb1": {
+  "value": 6.53,
+  "unit": "rank",
+  "n": 15,
+  "description": "mean Friedman rank on F1 (1 = best), EfficientNet-B1",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "mean_rank_mobilenetv3l": {
+  "value": 5.43,
+  "unit": "rank",
+  "n": 15,
+  "description": "mean Friedman rank on F1 (1 = best), MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "mean_rank_resnet152": {
+  "value": 3.2,
+  "unit": "rank",
+  "n": 15,
+  "description": "mean Friedman rank on F1 (1 = best), ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "mean_rank_convnextv2t": {
+  "value": 2.47,
+  "unit": "rank",
+  "n": 15,
+  "description": "mean Friedman rank on F1 (1 = best), ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "mean_rank_efficientnetv2s": {
+  "value": 5.67,
+  "unit": "rank",
+  "n": 15,
+  "description": "mean Friedman rank on F1 (1 = best), EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "mean_rank_swint": {
+  "value": 2.97,
+  "unit": "rank",
+  "n": 15,
+  "description": "mean Friedman rank on F1 (1 = best), Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "mean_rank_dinov2vits14": {
+  "value": 4.43,
+  "unit": "rank",
+  "n": 15,
+  "description": "mean Friedman rank on F1 (1 = best), DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "mean_rank_mobilenetv4m": {
+  "value": 5.3,
+  "unit": "rank",
+  "n": 15,
+  "description": "mean Friedman rank on F1 (1 = best), MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_q005": {
+  "value": 3.031,
+  "unit": "",
+  "n": null,
+  "description": "Nemenyi critical q (alpha 0.05, k = 8)",
+  "source": "scipy studentized_range",
+  "date": "2026-12-20"
+ },
+ "nemenyi_cd": {
+  "value": 2.71,
+  "unit": "rank",
+  "n": 15,
+  "description": "Nemenyi critical difference (alpha 0.05)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_check_maxdiff_vs_notebook": {
+  "value": 0.0,
+  "unit": "",
+  "n": null,
+  "description": "max |p| difference vs scikit-posthocs in Colab",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_efficientnetb1_vs_mobilenetv3l": {
+  "value": 0.923,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, EfficientNet-B1 vs MobileNetV3-L",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_efficientnetb1_vs_resnet152": {
+  "value": 0.00479,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, EfficientNet-B1 vs ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_efficientnetb1_vs_convnextv2t": {
+  "value": 0.000147,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, EfficientNet-B1 vs ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_efficientnetb1_vs_efficientnetv2s": {
+  "value": 0.979,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, EfficientNet-B1 vs EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_efficientnetb1_vs_swint": {
+  "value": 0.00171,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, EfficientNet-B1 vs Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_efficientnetb1_vs_dinov2vits14": {
+  "value": 0.268,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, EfficientNet-B1 vs DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_efficientnetb1_vs_mobilenetv4m": {
+  "value": 0.867,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, EfficientNet-B1 vs MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_mobilenetv3l_vs_resnet152": {
+  "value": 0.197,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, MobileNetV3-L vs ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_mobilenetv3l_vs_convnextv2t": {
+  "value": 0.0205,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, MobileNetV3-L vs ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_mobilenetv3l_vs_efficientnetv2s": {
+  "value": 1.0,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, MobileNetV3-L vs EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_mobilenetv3l_vs_swint": {
+  "value": 0.106,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, MobileNetV3-L vs Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_mobilenetv3l_vs_dinov2vits14": {
+  "value": 0.953,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, MobileNetV3-L vs DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_mobilenetv3l_vs_mobilenetv4m": {
+  "value": 1.0,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, MobileNetV3-L vs MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_resnet152_vs_convnextv2t": {
+  "value": 0.992,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, ResNet-152 vs ConvNeXt V2-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_resnet152_vs_efficientnetv2s": {
+  "value": 0.106,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, ResNet-152 vs EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_resnet152_vs_swint": {
+  "value": 1.0,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, ResNet-152 vs Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_resnet152_vs_dinov2vits14": {
+  "value": 0.867,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, ResNet-152 vs DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_resnet152_vs_mobilenetv4m": {
+  "value": 0.268,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, ResNet-152 vs MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_convnextv2t_vs_efficientnetv2s": {
+  "value": 0.00832,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, ConvNeXt V2-T vs EfficientNetV2-S",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_convnextv2t_vs_swint": {
+  "value": 0.999,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, ConvNeXt V2-T vs Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_convnextv2t_vs_dinov2vits14": {
+  "value": 0.352,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, ConvNeXt V2-T vs DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_convnextv2t_vs_mobilenetv4m": {
+  "value": 0.0331,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, ConvNeXt V2-T vs MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_efficientnetv2s_vs_swint": {
+  "value": 0.0518,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, EfficientNetV2-S vs Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_efficientnetv2s_vs_dinov2vits14": {
+  "value": 0.867,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, EfficientNetV2-S vs DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_efficientnetv2s_vs_mobilenetv4m": {
+  "value": 1.0,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, EfficientNetV2-S vs MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_swint_vs_dinov2vits14": {
+  "value": 0.726,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, Swin-T vs DINOv2 ViT-S/14",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_swint_vs_mobilenetv4m": {
+  "value": 0.153,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, Swin-T vs MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "nemenyi_p_dinov2vits14_vs_mobilenetv4m": {
+  "value": 0.979,
+  "unit": "",
+  "n": 15,
+  "description": "Nemenyi p, DINOv2 ViT-S/14 vs MobileNetV4-M",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_diff_f1_mobilenetv3l": {
+  "value": 0.88,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "mean F1 difference vs EfficientNet-B1, MobileNetV3-L",
+  "source": "analyse.py corrected t",
+  "date": "2026-12-20"
+ },
+ "ct_ci_lo_mobilenetv3l": {
+  "value": -1.29,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI lower",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_ci_hi_mobilenetv3l": {
+  "value": 3.04,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI upper",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_t_mobilenetv3l": {
+  "value": 0.87,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t (df 14)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_p_mobilenetv3l": {
+  "value": 0.399,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t p (two-sided)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_pholm_mobilenetv3l": {
+  "value": 1.0,
+  "unit": "",
+  "n": 15,
+  "description": "Holm-adjusted p (7 comparisons)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_diff_f1_resnet152": {
+  "value": 2.18,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "mean F1 difference vs EfficientNet-B1, ResNet-152",
+  "source": "analyse.py corrected t",
+  "date": "2026-12-20"
+ },
+ "ct_ci_lo_resnet152": {
+  "value": -0.17,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI lower",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_ci_hi_resnet152": {
+  "value": 4.54,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI upper",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_t_resnet152": {
+  "value": 1.99,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t (df 14)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_p_resnet152": {
+  "value": 0.0667,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t p (two-sided)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_pholm_resnet152": {
+  "value": 0.333,
+  "unit": "",
+  "n": 15,
+  "description": "Holm-adjusted p (7 comparisons)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_diff_f1_convnextv2t": {
+  "value": 2.56,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "mean F1 difference vs EfficientNet-B1, ConvNeXt V2-T",
+  "source": "analyse.py corrected t",
+  "date": "2026-12-20"
+ },
+ "ct_ci_lo_convnextv2t": {
+  "value": 0.16,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI lower",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_ci_hi_convnextv2t": {
+  "value": 4.97,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI upper",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_t_convnextv2t": {
+  "value": 2.28,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t (df 14)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_p_convnextv2t": {
+  "value": 0.0385,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t p (two-sided)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_pholm_convnextv2t": {
+  "value": 0.231,
+  "unit": "",
+  "n": 15,
+  "description": "Holm-adjusted p (7 comparisons)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_diff_f1_efficientnetv2s": {
+  "value": 0.22,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "mean F1 difference vs EfficientNet-B1, EfficientNetV2-S",
+  "source": "analyse.py corrected t",
+  "date": "2026-12-20"
+ },
+ "ct_ci_lo_efficientnetv2s": {
+  "value": -3.51,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI lower",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_ci_hi_efficientnetv2s": {
+  "value": 3.95,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI upper",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_t_efficientnetv2s": {
+  "value": 0.13,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t (df 14)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_p_efficientnetv2s": {
+  "value": 0.901,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t p (two-sided)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_pholm_efficientnetv2s": {
+  "value": 1.0,
+  "unit": "",
+  "n": 15,
+  "description": "Holm-adjusted p (7 comparisons)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_diff_f1_swint": {
+  "value": 2.44,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "mean F1 difference vs EfficientNet-B1, Swin-T",
+  "source": "analyse.py corrected t",
+  "date": "2026-12-20"
+ },
+ "ct_ci_lo_swint": {
+  "value": 0.54,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI lower",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_ci_hi_swint": {
+  "value": 4.33,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI upper",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_t_swint": {
+  "value": 2.76,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t (df 14)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_p_swint": {
+  "value": 0.0155,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t p (two-sided)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_pholm_swint": {
+  "value": 0.108,
+  "unit": "",
+  "n": 15,
+  "description": "Holm-adjusted p (7 comparisons)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_diff_f1_dinov2vits14": {
+  "value": 1.28,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "mean F1 difference vs EfficientNet-B1, DINOv2 ViT-S/14",
+  "source": "analyse.py corrected t",
+  "date": "2026-12-20"
+ },
+ "ct_ci_lo_dinov2vits14": {
+  "value": -0.74,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI lower",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_ci_hi_dinov2vits14": {
+  "value": 3.3,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI upper",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_t_dinov2vits14": {
+  "value": 1.36,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t (df 14)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_p_dinov2vits14": {
+  "value": 0.195,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t p (two-sided)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_pholm_dinov2vits14": {
+  "value": 0.78,
+  "unit": "",
+  "n": 15,
+  "description": "Holm-adjusted p (7 comparisons)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_diff_f1_mobilenetv4m": {
+  "value": 0.08,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "mean F1 difference vs EfficientNet-B1, MobileNetV4-M",
+  "source": "analyse.py corrected t",
+  "date": "2026-12-20"
+ },
+ "ct_ci_lo_mobilenetv4m": {
+  "value": -4.32,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI lower",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_ci_hi_mobilenetv4m": {
+  "value": 4.48,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI upper",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_t_mobilenetv4m": {
+  "value": 0.04,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t (df 14)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_p_mobilenetv4m": {
+  "value": 0.97,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t p (two-sided)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_pholm_mobilenetv4m": {
+  "value": 1.0,
+  "unit": "",
+  "n": 15,
+  "description": "Holm-adjusted p (7 comparisons)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_top3_diff_convnextv2t_vs_swint": {
+  "value": 0.13,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "F1 difference ConvNeXt V2-T minus Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_top3_p_convnextv2t_vs_swint": {
+  "value": 0.847,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t p, ConvNeXt V2-T vs Swin-T",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_top3_ci_convnextv2t_vs_swint": {
+  "value": "-1.25 to 1.50",
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_top3_diff_convnextv2t_vs_resnet152": {
+  "value": 0.38,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "F1 difference ConvNeXt V2-T minus ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_top3_p_convnextv2t_vs_resnet152": {
+  "value": 0.615,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t p, ConvNeXt V2-T vs ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_top3_ci_convnextv2t_vs_resnet152": {
+  "value": "-1.20 to 1.96",
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_top3_diff_swint_vs_resnet152": {
+  "value": 0.25,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "F1 difference Swin-T minus ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_top3_p_swint_vs_resnet152": {
+  "value": 0.758,
+  "unit": "",
+  "n": 15,
+  "description": "corrected t p, Swin-T vs ResNet-152",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "ct_top3_ci_swint_vs_resnet152": {
+  "value": "-1.48 to 1.98",
+  "unit": "percentage points",
+  "n": 15,
+  "description": "corrected 95% CI",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "mcnemar_b_convnext_right_b1_wrong": {
+  "value": 35,
+  "unit": "images",
+  "n": 820,
+  "description": "images ConvNeXt V2 right, EfficientNet-B1 wrong (seed 0, pooled out-of-fold)",
+  "source": "Colab stats.json",
+  "date": "2026-12-20"
+ },
+ "mcnemar_c_b1_right_convnext_wrong": {
+  "value": 10,
+  "unit": "images",
+  "n": 820,
+  "description": "images EfficientNet-B1 right, ConvNeXt V2 wrong (seed 0)",
+  "source": "Colab stats.json",
+  "date": "2026-12-20"
+ },
+ "mcnemar_both_right": {
+  "value": 773,
+  "unit": "images",
+  "n": 820,
+  "description": "both right (seed 0)",
+  "source": "Colab stats.json",
+  "date": "2026-12-20"
+ },
+ "mcnemar_both_wrong": {
+  "value": 2,
+  "unit": "images",
+  "n": 820,
+  "description": "both wrong (seed 0)",
+  "source": "Colab stats.json",
+  "date": "2026-12-20"
+ },
+ "mcnemar_p": {
+  "value": 0.00025,
+  "unit": "",
+  "n": 820,
+  "description": "exact McNemar p, ConvNeXt V2 vs EfficientNet-B1 (seed 0)",
+  "source": "Colab stats.json",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_f1_ci_efficientnetb1": {
+  "value": "93.8\u201396.8",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), F1 95% CI, EfficientNet-B1",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_recall_ci_efficientnetb1": {
+  "value": "92.0\u201396.6",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Recall 95% CI, EfficientNet-B1",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_accuracy_ci_efficientnetb1": {
+  "value": "93.9\u201396.8",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Accuracy 95% CI, EfficientNet-B1",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_f1_ci_mobilenetv3l": {
+  "value": "97.0\u201398.9",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), F1 95% CI, MobileNetV3-L",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_recall_ci_mobilenetv3l": {
+  "value": "95.4\u201398.6",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Recall 95% CI, MobileNetV3-L",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_accuracy_ci_mobilenetv3l": {
+  "value": "97.1\u201398.9",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Accuracy 95% CI, MobileNetV3-L",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_f1_ci_resnet152": {
+  "value": "97.2\u201399.0",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), F1 95% CI, ResNet-152",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_recall_ci_resnet152": {
+  "value": "96.9\u201399.5",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Recall 95% CI, ResNet-152",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_accuracy_ci_resnet152": {
+  "value": "97.2\u201399.0",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Accuracy 95% CI, ResNet-152",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_f1_ci_convnextv2t": {
+  "value": "97.6\u201399.3",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), F1 95% CI, ConvNeXt V2-T",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_recall_ci_convnextv2t": {
+  "value": "98.4\u2013100.0",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Recall 95% CI, ConvNeXt V2-T",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_accuracy_ci_convnextv2t": {
+  "value": "97.7\u201399.3",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Accuracy 95% CI, ConvNeXt V2-T",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_f1_ci_efficientnetv2s": {
+  "value": "95.4\u201398.0",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), F1 95% CI, EfficientNetV2-S",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_recall_ci_efficientnetv2s": {
+  "value": "95.0\u201398.4",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Recall 95% CI, EfficientNetV2-S",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_accuracy_ci_efficientnetv2s": {
+  "value": "95.5\u201397.9",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Accuracy 95% CI, EfficientNetV2-S",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_f1_ci_swint": {
+  "value": "98.1\u201399.5",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), F1 95% CI, Swin-T",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_recall_ci_swint": {
+  "value": "97.4\u201399.5",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Recall 95% CI, Swin-T",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_accuracy_ci_swint": {
+  "value": "98.2\u201399.5",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Accuracy 95% CI, Swin-T",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_f1_ci_dinov2vits14": {
+  "value": "97.0\u201398.9",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), F1 95% CI, DINOv2 ViT-S/14",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_recall_ci_dinov2vits14": {
+  "value": "95.6\u201398.8",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Recall 95% CI, DINOv2 ViT-S/14",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_accuracy_ci_dinov2vits14": {
+  "value": "97.1\u201398.9",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Accuracy 95% CI, DINOv2 ViT-S/14",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_f1_ci_mobilenetv4m": {
+  "value": "96.4\u201398.6",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), F1 95% CI, MobileNetV4-M",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_recall_ci_mobilenetv4m": {
+  "value": "95.1\u201398.4",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Recall 95% CI, MobileNetV4-M",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "boot_seed0_accuracy_ci_mobilenetv4m": {
+  "value": "96.5\u201398.5",
+  "unit": "%",
+  "n": 820,
+  "description": "bootstrap 95% CI (2000 resamples, seed-0 pooled out-of-fold), Accuracy 95% CI, MobileNetV4-M",
+  "source": "Colab table2_bootstrap_ci.csv",
+  "date": "2026-12-20"
+ },
+ "params_m_efficientnetb1": {
+  "value": 6.52,
+  "unit": "million",
+  "n": null,
+  "description": "parameters, EfficientNet-B1",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "gmacs_efficientnetb1": {
+  "value": 0.57,
+  "unit": "GMACs",
+  "n": null,
+  "description": "multiply-accumulates per 224x224 image, EfficientNet-B1",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "cpu_ms_efficientnetb1": {
+  "value": 56.9,
+  "unit": "ms",
+  "n": 20,
+  "description": "CPU latency, batch 1, mean of 20 passes, EfficientNet-B1",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "params_m_mobilenetv3l": {
+  "value": 4.2,
+  "unit": "million",
+  "n": null,
+  "description": "parameters, MobileNetV3-L",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "gmacs_mobilenetv3l": {
+  "value": 0.22,
+  "unit": "GMACs",
+  "n": null,
+  "description": "multiply-accumulates per 224x224 image, MobileNetV3-L",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "cpu_ms_mobilenetv3l": {
+  "value": 25.37,
+  "unit": "ms",
+  "n": 20,
+  "description": "CPU latency, batch 1, mean of 20 passes, MobileNetV3-L",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "params_m_resnet152": {
+  "value": 58.15,
+  "unit": "million",
+  "n": null,
+  "description": "parameters, ResNet-152",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "gmacs_resnet152": {
+  "value": 11.51,
+  "unit": "GMACs",
+  "n": null,
+  "description": "multiply-accumulates per 224x224 image, ResNet-152",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "cpu_ms_resnet152": {
+  "value": 423.2,
+  "unit": "ms",
+  "n": 20,
+  "description": "CPU latency, batch 1, mean of 20 passes, ResNet-152",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "params_m_convnextv2t": {
+  "value": 27.87,
+  "unit": "million",
+  "n": null,
+  "description": "parameters, ConvNeXt V2-T",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "gmacs_convnextv2t": {
+  "value": 4.45,
+  "unit": "GMACs",
+  "n": null,
+  "description": "multiply-accumulates per 224x224 image, ConvNeXt V2-T",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "cpu_ms_convnextv2t": {
+  "value": 181.31,
+  "unit": "ms",
+  "n": 20,
+  "description": "CPU latency, batch 1, mean of 20 passes, ConvNeXt V2-T",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "params_m_efficientnetv2s": {
+  "value": 20.18,
+  "unit": "million",
+  "n": null,
+  "description": "parameters, EfficientNetV2-S",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "gmacs_efficientnetv2s": {
+  "value": 2.85,
+  "unit": "GMACs",
+  "n": null,
+  "description": "multiply-accumulates per 224x224 image, EfficientNetV2-S",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "cpu_ms_efficientnetv2s": {
+  "value": 233.68,
+  "unit": "ms",
+  "n": 20,
+  "description": "CPU latency, batch 1, mean of 20 passes, EfficientNetV2-S",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "params_m_swint": {
+  "value": 27.52,
+  "unit": "million",
+  "n": null,
+  "description": "parameters, Swin-T",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "gmacs_swint": {
+  "value": 4.49,
+  "unit": "GMACs",
+  "n": null,
+  "description": "multiply-accumulates per 224x224 image, Swin-T",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "cpu_ms_swint": {
+  "value": 216.85,
+  "unit": "ms",
+  "n": 20,
+  "description": "CPU latency, batch 1, mean of 20 passes, Swin-T",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "params_m_dinov2vits14": {
+  "value": 21.63,
+  "unit": "million",
+  "n": null,
+  "description": "parameters, DINOv2 ViT-S/14",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "gmacs_dinov2vits14": {
+  "value": 5.51,
+  "unit": "GMACs",
+  "n": null,
+  "description": "multiply-accumulates per 224x224 image, DINOv2 ViT-S/14",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "cpu_ms_dinov2vits14": {
+  "value": 152.96,
+  "unit": "ms",
+  "n": 20,
+  "description": "CPU latency, batch 1, mean of 20 passes, DINOv2 ViT-S/14",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "params_m_mobilenetv4m": {
+  "value": 8.44,
+  "unit": "million",
+  "n": null,
+  "description": "parameters, MobileNetV4-M",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "gmacs_mobilenetv4m": {
+  "value": 0.83,
+  "unit": "GMACs",
+  "n": null,
+  "description": "multiply-accumulates per 224x224 image, MobileNetV4-M",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "cpu_ms_mobilenetv4m": {
+  "value": 49.4,
+  "unit": "ms",
+  "n": 20,
+  "description": "CPU latency, batch 1, mean of 20 passes, MobileNetV4-M",
+  "source": "Colab table4_efficiency.csv",
+  "date": "2026-12-20"
+ },
+ "gmacs_ratio_convnext_to_mnv3": {
+  "value": 20.2,
+  "unit": "x",
+  "n": null,
+  "description": "ConvNeXt V2 GMACs / MobileNetV3-L GMACs",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "cpu_ratio_convnext_to_mnv3": {
+  "value": 7.1,
+  "unit": "x",
+  "n": null,
+  "description": "ConvNeXt V2 CPU ms / MobileNetV3-L CPU ms",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "spearman_gmacs_f1_rho": {
+  "value": 0.64,
+  "unit": "",
+  "n": 8,
+  "description": "Spearman rho, GMACs vs mean F1 across 8 models (descriptive)",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "spearman_gmacs_f1_p": {
+  "value": 0.086,
+  "unit": "",
+  "n": 8,
+  "description": "p for the above",
+  "source": "analyse.py",
+  "date": "2026-12-20"
+ },
+ "acc_spread_best_minus_worst": {
+  "value": 2.52,
+  "unit": "percentage points",
+  "n": null,
+  "description": "mean accuracy, ConvNeXt V2-T minus EfficientNet-B1",
+  "source": "derived from ledger",
+  "date": "2026-12-15"
+ },
+ "acc_range_width_efficientnetb1": {
+  "value": 7.32,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "highest minus lowest single-run accuracy, EfficientNet-B1",
+  "source": "derived from ledger",
+  "date": "2026-12-15"
+ },
+ "image_size_px": {
+  "value": "600 x 480",
+  "unit": "px",
+  "n": 50,
+  "description": "size of the first 50 images checked (all identical)",
+  "source": "notebook cell 3 output",
+  "date": "2026-12-15"
+ },
+ "seed0_pooled_acc_b1_from_mcnemar": {
+  "value": 95.49,
+  "unit": "%",
+  "n": 820,
+  "description": "check: B1 correct/820 from McNemar table",
+  "source": "derived",
+  "date": "2026-12-15"
+ },
+ "seed0_pooled_acc_convnext_from_mcnemar": {
+  "value": 98.54,
+  "unit": "%",
+  "n": 820,
+  "description": "check: ConvNeXt correct/820 from McNemar table",
+  "source": "derived",
+  "date": "2026-12-15"
+ },
+ "li_split_train": {
+  "value": 600,
+  "unit": "images",
+  "n": null,
+  "description": "Li et al. training images",
+  "source": "Li et al. 2026 (via earlier PDF reading)",
+  "date": "2026-12-15"
+ },
+ "li_split_test": {
+  "value": 220,
+  "unit": "images",
+  "n": null,
+  "description": "Li et al. test images",
+  "source": "Li et al. 2026",
+  "date": "2026-12-15"
+ },
+ "li_epochs": {
+  "value": 100,
+  "unit": "epochs",
+  "n": null,
+  "description": "Li et al. fixed training epochs",
+  "source": "Li et al. 2026",
+  "date": "2026-12-15"
+ },
+ "acc_diff_convnext_minus_mnv3": {
+  "value": 1.62,
+  "unit": "percentage points",
+  "n": null,
+  "description": "mean accuracy ConvNeXt V2-T minus MobileNetV3-L",
+  "source": "derived from ledger",
+  "date": "2026-12-15"
+ },
+ "one_image_share_li_test": {
+  "value": 0.45,
+  "unit": "percentage points",
+  "n": 220,
+  "description": "accuracy change from one image in a 220-image test set",
+  "source": "derived",
+  "date": "2026-12-15"
+ },
+ "gradcam_b1_p_missed_1": {
+  "value": 0.46,
+  "unit": "probability",
+  "n": 1,
+  "description": "EfficientNet-B1 P(damaged), missed damaged image 1",
+  "source": "Colab fig_gradcam.png (panel titles, read via Drive text extraction)",
+  "date": "2026-12-15"
+ },
+ "gradcam_b1_p_missed_2": {
+  "value": 0.38,
+  "unit": "probability",
+  "n": 1,
+  "description": "EfficientNet-B1 P(damaged), missed damaged image 2",
+  "source": "Colab fig_gradcam.png (panel titles, read via Drive text extraction)",
+  "date": "2026-12-15"
+ },
+ "gradcam_convnext_p_on_missed_min": {
+  "value": 0.99,
+  "unit": "probability",
+  "n": 1,
+  "description": "ConvNeXt V2-T lowest P(damaged) on the two images B1 missed",
+  "source": "Colab fig_gradcam.png (panel titles, read via Drive text extraction)",
+  "date": "2026-12-15"
+ },
+ "gradcam_b1_p_false_positive": {
+  "value": 1.0,
+  "unit": "probability",
+  "n": 1,
+  "description": "EfficientNet-B1 P(damaged), undamaged image",
+  "source": "Colab fig_gradcam.png (panel titles, read via Drive text extraction)",
+  "date": "2026-12-15"
+ },
+ "gradcam_convnext_p_false_positive": {
+  "value": 0.0,
+  "unit": "probability",
+  "n": 1,
+  "description": "ConvNeXt V2-T P(damaged), same undamaged image",
+  "source": "Colab fig_gradcam.png (panel titles, read via Drive text extraction)",
+  "date": "2026-12-15"
+ },
+ "cm_b1_tn": {
+  "value": 396,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_b1_fp": {
+  "value": 14,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_b1_fn": {
+  "value": 23,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_b1_tp": {
+  "value": 387,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_cnx_tn": {
+  "value": 401,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_cnx_fp": {
+  "value": 9,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_cnx_fn": {
+  "value": 3,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_cnx_tp": {
+  "value": 407,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "li_auc_b1": {
+  "value": 0.99,
+  "unit": "",
+  "n": 220,
+  "description": "ROC AUC of EfficientNet-B1 reported by Li et al.",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_train_damaged": {
+  "value": 300,
+  "unit": "images",
+  "n": null,
+  "description": "Li training damaged",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_train_undamaged": {
+  "value": 300,
+  "unit": "images",
+  "n": null,
+  "description": "",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_test_damaged": {
+  "value": 110,
+  "unit": "images",
+  "n": null,
+  "description": "",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_test_undamaged": {
+  "value": 110,
+  "unit": "images",
+  "n": null,
+  "description": "",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_event_year": {
+  "value": 2011,
+  "unit": "",
+  "n": null,
+  "description": "Great East Japan Earthquake, Tohoku",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_code_lr": {
+  "value": 0.001,
+  "unit": "",
+  "n": null,
+  "description": "Adam learning rate",
+  "source": "Li et al. released code, GitHub ZhengStone/Bridge-and-Road-Damage-Detection, commit 5efb883 (26 Aug 2024)",
+  "date": "2026-12-17"
+ },
+ "li_code_step": {
+  "value": 60,
+  "unit": "epochs",
+  "n": null,
+  "description": "StepLR step size (gamma 0.1)",
+  "source": "Li et al. released code, GitHub ZhengStone/Bridge-and-Road-Damage-Detection, commit 5efb883 (26 Aug 2024)",
+  "date": "2026-12-17"
+ },
+ "li_code_batch": {
+  "value": 8,
+  "unit": "",
+  "n": null,
+  "description": "batch size in README command",
+  "source": "Li et al. released code, GitHub ZhengStone/Bridge-and-Road-Damage-Detection, commit 5efb883 (26 Aug 2024)",
+  "date": "2026-12-17"
+ },
+ "li_code_epochs": {
+  "value": 100,
+  "unit": "epochs",
+  "n": null,
+  "description": "max epochs in README command; weights saved after final epoch, no validation",
+  "source": "Li et al. released code, GitHub ZhengStone/Bridge-and-Road-Damage-Detection, commit 5efb883 (26 Aug 2024)",
+  "date": "2026-12-17"
+ },
+ "li_code_pad": {
+  "value": "600x480 padded to 640x640",
+  "unit": "px",
+  "n": null,
+  "description": "transforms.Pad((0,0,40,160)); no resize, normalisation or augmentation",
+  "source": "Li et al. released code, GitHub ZhengStone/Bridge-and-Road-Damage-Detection, commit 5efb883 (26 Aug 2024)",
+  "date": "2026-12-17"
+ }
+}

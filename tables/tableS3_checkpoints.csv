@@ -1,0 +1,9 @@
+Model,timm checkpoint
+EfficientNet-B1*,efficientnet_b1.ft_in1k
+MobileNetV3-L*,mobilenetv3_large_100.ra_in1k
+ResNet-152*,resnet152.tv2_in1k
+ConvNeXt V2-T,convnextv2_tiny.fcmae_ft_in22k_in1k
+EfficientNetV2-S,tf_efficientnetv2_s.in21k_ft_in1k
+Swin-T,swin_tiny_patch4_window7_224.ms_in22k_ft_in1k
+DINOv2 ViT-S/14,vit_small_patch14_dinov2.lvd142m
+MobileNetV4-M,mobilenetv4_conv_medium.e500_r256_in1k

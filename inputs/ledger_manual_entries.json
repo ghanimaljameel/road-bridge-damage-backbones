@@ -1,0 +1,274 @@
+{
+ "acc_spread_best_minus_worst": {
+  "value": 2.52,
+  "unit": "percentage points",
+  "n": null,
+  "description": "mean accuracy, ConvNeXt V2-T minus EfficientNet-B1",
+  "source": "derived from ledger",
+  "date": "2026-12-15"
+ },
+ "acc_range_width_efficientnetb1": {
+  "value": 7.32,
+  "unit": "percentage points",
+  "n": 15,
+  "description": "highest minus lowest single-run accuracy, EfficientNet-B1",
+  "source": "derived from ledger",
+  "date": "2026-12-15"
+ },
+ "image_size_px": {
+  "value": "600 x 480",
+  "unit": "px",
+  "n": 50,
+  "description": "size of the first 50 images checked (all identical)",
+  "source": "notebook cell 3 output",
+  "date": "2026-12-15"
+ },
+ "seed0_pooled_acc_b1_from_mcnemar": {
+  "value": 95.49,
+  "unit": "%",
+  "n": 820,
+  "description": "check: B1 correct/820 from McNemar table",
+  "source": "derived",
+  "date": "2026-12-15"
+ },
+ "seed0_pooled_acc_convnext_from_mcnemar": {
+  "value": 98.54,
+  "unit": "%",
+  "n": 820,
+  "description": "check: ConvNeXt correct/820 from McNemar table",
+  "source": "derived",
+  "date": "2026-12-15"
+ },
+ "li_split_train": {
+  "value": 600,
+  "unit": "images",
+  "n": null,
+  "description": "Li et al. training images",
+  "source": "Li et al. 2026 (via earlier PDF reading)",
+  "date": "2026-12-15"
+ },
+ "li_split_test": {
+  "value": 220,
+  "unit": "images",
+  "n": null,
+  "description": "Li et al. test images",
+  "source": "Li et al. 2026",
+  "date": "2026-12-15"
+ },
+ "li_epochs": {
+  "value": 100,
+  "unit": "epochs",
+  "n": null,
+  "description": "Li et al. fixed training epochs",
+  "source": "Li et al. 2026",
+  "date": "2026-12-15"
+ },
+ "acc_diff_convnext_minus_mnv3": {
+  "value": 1.62,
+  "unit": "percentage points",
+  "n": null,
+  "description": "mean accuracy ConvNeXt V2-T minus MobileNetV3-L",
+  "source": "derived from ledger",
+  "date": "2026-12-15"
+ },
+ "one_image_share_li_test": {
+  "value": 0.45,
+  "unit": "percentage points",
+  "n": 220,
+  "description": "accuracy change from one image in a 220-image test set",
+  "source": "derived",
+  "date": "2026-12-15"
+ },
+ "gradcam_b1_p_missed_1": {
+  "value": 0.46,
+  "unit": "probability",
+  "n": 1,
+  "description": "EfficientNet-B1 P(damaged), missed damaged image 1",
+  "source": "Colab fig_gradcam.png (panel titles, read via Drive text extraction)",
+  "date": "2026-12-15"
+ },
+ "gradcam_b1_p_missed_2": {
+  "value": 0.38,
+  "unit": "probability",
+  "n": 1,
+  "description": "EfficientNet-B1 P(damaged), missed damaged image 2",
+  "source": "Colab fig_gradcam.png (panel titles, read via Drive text extraction)",
+  "date": "2026-12-15"
+ },
+ "gradcam_convnext_p_on_missed_min": {
+  "value": 0.99,
+  "unit": "probability",
+  "n": 1,
+  "description": "ConvNeXt V2-T lowest P(damaged) on the two images B1 missed",
+  "source": "Colab fig_gradcam.png (panel titles, read via Drive text extraction)",
+  "date": "2026-12-15"
+ },
+ "gradcam_b1_p_false_positive": {
+  "value": 1.0,
+  "unit": "probability",
+  "n": 1,
+  "description": "EfficientNet-B1 P(damaged), undamaged image",
+  "source": "Colab fig_gradcam.png (panel titles, read via Drive text extraction)",
+  "date": "2026-12-15"
+ },
+ "gradcam_convnext_p_false_positive": {
+  "value": 0.0,
+  "unit": "probability",
+  "n": 1,
+  "description": "ConvNeXt V2-T P(damaged), same undamaged image",
+  "source": "Colab fig_gradcam.png (panel titles, read via Drive text extraction)",
+  "date": "2026-12-15"
+ },
+ "cm_b1_tn": {
+  "value": 396,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_b1_fp": {
+  "value": 14,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_b1_fn": {
+  "value": 23,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_b1_tp": {
+  "value": 387,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_cnx_tn": {
+  "value": 401,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_cnx_fp": {
+  "value": 9,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_cnx_fn": {
+  "value": 3,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "cm_cnx_tp": {
+  "value": 407,
+  "unit": "images",
+  "n": 820,
+  "description": "confusion-matrix cell, seed 0",
+  "source": "Colab fig_confusion.png (seed-0 pooled out-of-fold)",
+  "date": "2026-12-17"
+ },
+ "li_auc_b1": {
+  "value": 0.99,
+  "unit": "",
+  "n": 220,
+  "description": "ROC AUC of EfficientNet-B1 reported by Li et al.",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_train_damaged": {
+  "value": 300,
+  "unit": "images",
+  "n": null,
+  "description": "Li training damaged",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_train_undamaged": {
+  "value": 300,
+  "unit": "images",
+  "n": null,
+  "description": "",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_test_damaged": {
+  "value": 110,
+  "unit": "images",
+  "n": null,
+  "description": "",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_test_undamaged": {
+  "value": 110,
+  "unit": "images",
+  "n": null,
+  "description": "",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_event_year": {
+  "value": 2011,
+  "unit": "",
+  "n": null,
+  "description": "Great East Japan Earthquake, Tohoku",
+  "source": "Li et al. 2026 (paper)",
+  "date": "2026-12-17"
+ },
+ "li_code_lr": {
+  "value": 0.001,
+  "unit": "",
+  "n": null,
+  "description": "Adam learning rate",
+  "source": "Li et al. released code, GitHub ZhengStone/Bridge-and-Road-Damage-Detection, commit 5efb883 (26 Aug 2024)",
+  "date": "2026-12-17"
+ },
+ "li_code_step": {
+  "value": 60,
+  "unit": "epochs",
+  "n": null,
+  "description": "StepLR step size (gamma 0.1)",
+  "source": "Li et al. released code, GitHub ZhengStone/Bridge-and-Road-Damage-Detection, commit 5efb883 (26 Aug 2024)",
+  "date": "2026-12-17"
+ },
+ "li_code_batch": {
+  "value": 8,
+  "unit": "",
+  "n": null,
+  "description": "batch size in README command",
+  "source": "Li et al. released code, GitHub ZhengStone/Bridge-and-Road-Damage-Detection, commit 5efb883 (26 Aug 2024)",
+  "date": "2026-12-17"
+ },
+ "li_code_epochs": {
+  "value": 100,
+  "unit": "epochs",
+  "n": null,
+  "description": "max epochs in README command; weights saved after final epoch, no validation",
+  "source": "Li et al. released code, GitHub ZhengStone/Bridge-and-Road-Damage-Detection, commit 5efb883 (26 Aug 2024)",
+  "date": "2026-12-17"
+ },
+ "li_code_pad": {
+  "value": "600x480 padded to 640x640",
+  "unit": "px",
+  "n": null,
+  "description": "transforms.Pad((0,0,40,160)); no resize, normalisation or augmentation",
+  "source": "Li et al. released code, GitHub ZhengStone/Bridge-and-Road-Damage-Detection, commit 5efb883 (26 Aug 2024)",
+  "date": "2026-12-17"
+ }
+}

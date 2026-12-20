@@ -1,0 +1,18 @@
+digraph G {
+  graph [rankdir=TB, fontname="Liberation Sans", nodesep=0.3, ranksep=0.35, splines=ortho, pad=0.04];
+  node  [shape=box, style="rounded,filled", fillcolor="#F4F4F4", color="#555555", fontname="Liberation Sans", fontsize=8.5, margin="0.09,0.05", penwidth=0.7];
+  edge  [color="#555555", arrowsize=0.55, penwidth=0.7];
+  data  [label=<<B>1 Data</B><BR ALIGN="LEFT"/>Li et al. (2026) open data<BR ALIGN="LEFT"/>820 orthophoto patches<BR ALIGN="LEFT"/>410 damaged, 410 undamaged<BR ALIGN="LEFT"/>MD5 check: 0 duplicates<BR ALIGN="LEFT"/>>];
+  split [label=<<B>2 Evaluation protocol</B><BR ALIGN="LEFT"/>Stratified 5-fold CV × 3 seeds<BR ALIGN="LEFT"/>= 15 runs per model<BR ALIGN="LEFT"/>164 test images per fold<BR ALIGN="LEFT"/>15% of each training fold<BR ALIGN="LEFT"/>held out for early stopping<BR ALIGN="LEFT"/>>];
+  models[label=<<B>3 Eight backbones, one recipe</B><BR ALIGN="LEFT"/>From Li et al.: EfficientNet-B1,<BR ALIGN="LEFT"/>MobileNetV3-L, ResNet-152<BR ALIGN="LEFT"/>Newer: ConvNeXt V2-T, Swin-T,<BR ALIGN="LEFT"/>EfficientNetV2-S, MobileNetV4-M,<BR ALIGN="LEFT"/>DINOv2 ViT-S/14 (all pretrained)<BR ALIGN="LEFT"/>>];
+  eval  [label=<<B>4 Outputs per run</B><BR ALIGN="LEFT"/>Accuracy, precision, recall,<BR ALIGN="LEFT"/>F1, ROC AUC, MCC<BR ALIGN="LEFT"/>Out-of-fold predictions<BR ALIGN="LEFT"/>>];
+  ana   [label=<<B>5 Analyses</B><BR ALIGN="LEFT"/>Friedman + Nemenyi; corrected<BR ALIGN="LEFT"/>t-test + Holm; McNemar; bootstrap<BR ALIGN="LEFT"/>Cost: parameters, GMACs, latency<BR ALIGN="LEFT"/>Grad-CAM on correct and<BR ALIGN="LEFT"/>missed images<BR ALIGN="LEFT"/>>, fillcolor="#E8F1F8"];
+  cmp   [label=<<B>6 Comparison</B><BR ALIGN="LEFT"/>With Li et al. (2026),<BR ALIGN="LEFT"/>single 600/220 split<BR ALIGN="LEFT"/>>, fillcolor="#FDF0E6"];
+  {rank=same; data; split; models}
+  {rank=same; eval; ana; cmp}
+  data -> split -> models;
+  models -> eval;
+  data -> cmp [style=invis]; split -> ana [style=invis];
+  cmp -> ana -> eval [style=invis];
+  eval -> ana [constraint=false]; ana -> cmp [constraint=false];
+}
