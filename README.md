@@ -7,7 +7,7 @@ Author: Ghanim Q. Al-Jameel, Department of Civil Engineering, University of Wari
 ## What is where
 
 - `notebook/Road_Bridge_Damage_Modern_Backbones.ipynb` is the Colab notebook that trained and tested every model, with its outputs. It ran on a T4 GPU. After the runs, one code comment that wrongly described the images as colour maps was corrected; the code itself is unchanged.
-- `inputs/` holds the notebook's results. `fold_metrics.csv` has all 120 runs. Beside it are the notebook's summary tables, the single-split results of Li et al. and `ledger_manual_entries.json`, which holds values read by hand from their paper, their released code and the notebook figures. `CHECKSUMS.txt` gives SHA-256 sums of the original files.
+- `inputs/` holds the notebook's results. `fold_metrics.csv` has all 120 runs, and `oof_predictions.csv` has the predicted probability of damage for every image, model and seed. Beside it are the notebook's summary tables, the single-split results of Li et al. and `ledger_manual_entries.json`, which holds values read by hand from their paper, their released code and the notebook figures. `CHECKSUMS.txt` gives SHA-256 sums of the original files.
 - `analysis/analyse.py` checks the data, recomputes every statistic against the notebook's own output and writes `results_ledger.json`. Every number in the paper is in that ledger.
 - `tables/` has Tables 1–4 and S1–S4 as CSV files. `make_tables.py` builds all of them except Table 1, which is text written from the paper and code of Li et al.
 - `figures/` has Figures 1–7. `make_figures.py` draws Figures 2, 3, 4 and 6. Figure 1 is drawn from `Figure1_workflow.dot` with Graphviz, and the notebook made Figures 5 and 7.
